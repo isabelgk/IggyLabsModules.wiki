@@ -3,6 +3,7 @@
 ## Intro
 Table is a wavetable oscillator for user-provided wavetables like those you might import into a VST wavetable synthesizer. It supports 16 channels of polyphony.
 
+![osc_gen example](https://raw.githubusercontent.com/harveyormston/osc_gen/main/examples/images/tube.png)
 ## How to use
 Table is small and intended to be easy to understand.
 
