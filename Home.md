@@ -1,3 +1,6 @@
-Welcome to the IggyLabsModules wiki!
+# iggy.labs modules for VCV Rack
 
-Here you can find manuals for the modules in my collection.
+
+## Oscillators
+
+- table: 2HP user-wavetable oscillator
