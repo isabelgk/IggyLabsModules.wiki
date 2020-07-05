@@ -31,4 +31,4 @@ In order to import a wavetable, you will have to select the length of a single c
 ## Developer notes
 In order to reduce aliasing, Table creates multiple copies of each cycle and bandlimits them in intervals of octaves. Adjusting the pitch up on the oscillator allows the module to select the appropriately bandlimited wavetable to maximize the number of harmonics while avoiding audible aliasing. Thank you to Nigel Redmon for the [series](https://www.earlevel.com/main/2020/01/04/further-thoughts-on-wave-table-oscillators/) on EarLevel Engineering which helped in implementing this technique.
 
-Improvements on CPU usage have been adapted from the Squinky Labs demo VCO2 have been implemented.
+Improvements on CPU usage have been adapted from the Squinky Labs [Demo](https://github.com/squinkylabs/Demo) VCO2.
