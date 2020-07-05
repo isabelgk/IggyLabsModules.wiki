@@ -1,5 +1,7 @@
 # Table
 ![Table screenshot](https://github.com/IggyLabs/IggyLabsModules/blob/master/res/img/table_1.png)
+[YouTube demo](https://www.youtube.com/watch?v=gjz9PFwesQk)
+
 ## Intro
 Table is a wavetable oscillator for user-provided wavetables like those you might import into a VST wavetable synthesizer. It supports 16 channels of polyphony.
 
