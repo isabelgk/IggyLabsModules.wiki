@@ -17,7 +17,7 @@ The three parameters:
 3. V/oct: Coarse, semitone frequency tuning
 
 ## Suggested resources
-- [WaveEdit](https://synthtech.com/waveedit) by Synthesis Technology is a _free_, open-source wavetable editor for PC/Mac/Linux which outputs 512 sample/cycle wavetables
+- [WaveEdit](https://synthtech.com/waveedit) by Synthesis Technology is a _free_, open-source wavetable editor for PC/Mac/Linux which outputs 256 sample/cycle wavetables
 - Elektronauts user Taro's [collection](https://www.elektronauts.com/t/free-wavetables/121639)
 - [osc_gen](https://github.com/harveyormston/osc_gen) Python package to generate wavetables of any length you choose
 - If you own Xfer Serum, the wavetable editor can export wavetables (2048 samples/cycle)
