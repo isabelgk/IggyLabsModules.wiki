@@ -17,7 +17,7 @@ The three parameters:
 3. V/oct: Coarse, semitone frequency tuning
 
 ## Suggested resources
-- [WaveEdit](https://synthtech.com/waveedit) by Synthesis Technology is a _free_, open-source wavetable editor for PC/Mac/Linux which outputs 256 sample/cycle wavetables
+- [WaveEdit](https://synthtech.com/waveedit) by Synthesis Technology is a _free_, open-source wavetable editor for PC/Mac/Linux which outputs 256 sample/cycle wavetables. Bonus: it was created by Andrew Belt, developer of VCV Rack 😃 
 - Elektronauts user Taro's [collection](https://www.elektronauts.com/t/free-wavetables/121639)
 - [osc_gen](https://github.com/harveyormston/osc_gen) Python package to generate wavetables of any length you choose
 - If you own Xfer Serum, the wavetable editor can export wavetables (2048 samples/cycle)
@@ -27,7 +27,7 @@ The three parameters:
 ## Determining cycle length
 In order to import a wavetable, you will have to select the length of a single cycle so Table knows how to split up the consolidated wave file properly. Unfortunately there is no standard cycle length, but here are some options.
 1. Sometimes the creator of the wavetable will let you know. For example, the Taro collection (see above) names their samples with a suffix of [256, 512, 1024, 2048]. 
-2. You can also try importing into WaveEdit which splits up the sample for you into 512-sample cycles. From that visual you may be able to guess the sample length.
+2. You can also try importing into WaveEdit which splits up the sample for you into 256-sample cycles. From that visual you may be able to guess the sample length.
 3. Try out the different options to see what sounds best!
 
 ---
